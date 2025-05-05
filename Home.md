@@ -1,0 +1,7 @@
+| **Title**      | **Description/Code**  |
+|----------------|-----------------------|
+| [Node.js + MongoDB Vocab App Basic](https://github.com/potatoscript/node-vocab-app/wiki/Basic-Tutorial) | Build a Japanese vocabulary app using Node.js, Express, MongoDB (Docker), and Mongoose. Includes project setup, API routes, database model, server creation, and testing with Postman. Optional frontend with React to be added later. |
+
+
+
+
