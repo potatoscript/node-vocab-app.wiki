@@ -1,7 +1,9 @@
 ## 🧰 Prerequisites
 
-✅ Docker MongoDB running (you’ve done this using `mongo:4.4`)
+✅ Docker MongoDB running 
+
 ✅ Node.js and npm installed
+
 ✅ A code editor (like VS Code)
 
 ---
